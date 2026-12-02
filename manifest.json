@@ -813,6 +813,15 @@
         "hero_plain": "images/tool/opendde/hero_plain.png"
       }
     },
+    "tool/opendde_v2": {
+      "variants": {
+        "social": "images/tool/opendde_v2/social.png",
+        "carousel": "images/tool/opendde_v2/carousel.png",
+        "app": "images/tool/opendde_v2/app.png",
+        "hero": "images/tool/opendde_v2/hero.png",
+        "hero_plain": "images/tool/opendde_v2/hero_plain.png"
+      }
+    },
     "tool/protenix": {
       "variants": {
         "social": "images/tool/protenix/social.png",
