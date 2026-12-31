@@ -21,12 +21,17 @@
     "hero_plain": [
       1600,
       500
+    ],
+    "icon": [
+      96,
+      96
     ]
   },
   "default": {
     "social": "default/social.png",
     "carousel": "default/carousel.png",
-    "hero": "default/hero.png"
+    "hero": "default/hero.png",
+    "icon": "default/icon.png"
   },
   "kind_defaults": {
     "tool": {
@@ -34,22 +39,26 @@
       "carousel": "default/tool/carousel.png",
       "hero": "default/tool/hero.png",
       "app": "default/tool/app.png",
-      "hero_plain": "default/tool/hero_plain.png"
+      "hero_plain": "default/tool/hero_plain.png",
+      "icon": "default/tool/icon.png"
     },
     "constraint": {
       "social": "default/constraint/social.png",
       "carousel": "default/constraint/carousel.png",
-      "hero": "default/constraint/hero.png"
+      "hero": "default/constraint/hero.png",
+      "icon": "default/constraint/icon.png"
     },
     "generator": {
       "social": "default/generator/social.png",
       "carousel": "default/generator/carousel.png",
-      "hero": "default/generator/hero.png"
+      "hero": "default/generator/hero.png",
+      "icon": "default/generator/icon.png"
     },
     "optimizer": {
       "social": "default/optimizer/social.png",
       "carousel": "default/optimizer/carousel.png",
-      "hero": "default/optimizer/hero.png"
+      "hero": "default/optimizer/hero.png",
+      "icon": "default/optimizer/icon.png"
     }
   },
   "covers": {
@@ -81,7 +90,8 @@
         "carousel": "images/tool/bindcraft/carousel.png",
         "hero": "images/tool/bindcraft/hero.png",
         "app": "images/tool/bindcraft/app.png",
-        "hero_plain": "images/tool/bindcraft/hero_plain.png"
+        "hero_plain": "images/tool/bindcraft/hero_plain.png",
+        "icon": "images/tool/bindcraft/icon.png"
       }
     },
     "tool/freebindcraft": {
@@ -90,7 +100,8 @@
         "carousel": "images/tool/freebindcraft/carousel.png",
         "hero": "images/tool/freebindcraft/hero.png",
         "app": "images/tool/freebindcraft/app.png",
-        "hero_plain": "images/tool/freebindcraft/hero_plain.png"
+        "hero_plain": "images/tool/freebindcraft/hero_plain.png",
+        "icon": "images/tool/freebindcraft/icon.png"
       }
     },
     "tool/germinal": {
@@ -99,7 +110,8 @@
         "carousel": "images/tool/germinal/carousel.png",
         "hero": "images/tool/germinal/hero.png",
         "app": "images/tool/germinal/app.png",
-        "hero_plain": "images/tool/germinal/hero_plain.png"
+        "hero_plain": "images/tool/germinal/hero_plain.png",
+        "icon": "images/tool/germinal/icon.png"
       }
     },
     "tool/evo1": {
@@ -108,7 +120,8 @@
         "carousel": "images/tool/evo1/carousel.png",
         "hero": "images/tool/evo1/hero.png",
         "app": "images/tool/evo1/app.png",
-        "hero_plain": "images/tool/evo1/hero_plain.png"
+        "hero_plain": "images/tool/evo1/hero_plain.png",
+        "icon": "images/tool/evo1/icon.png"
       }
     },
     "tool/evo2": {
@@ -117,7 +130,8 @@
         "carousel": "images/tool/evo2/carousel.png",
         "hero": "images/tool/evo2/hero.png",
         "app": "images/tool/evo2/app.png",
-        "hero_plain": "images/tool/evo2/hero_plain.png"
+        "hero_plain": "images/tool/evo2/hero_plain.png",
+        "icon": "images/tool/evo2/icon.png"
       }
     },
     "tool/progen2": {
@@ -126,7 +140,8 @@
         "carousel": "images/tool/progen2/carousel.png",
         "hero": "images/tool/progen2/hero.png",
         "app": "images/tool/progen2/app.png",
-        "hero_plain": "images/tool/progen2/hero_plain.png"
+        "hero_plain": "images/tool/progen2/hero_plain.png",
+        "icon": "images/tool/progen2/icon.png"
       }
     },
     "tool/progen3": {
@@ -135,7 +150,8 @@
         "carousel": "images/tool/progen3/carousel.png",
         "hero": "images/tool/progen3/hero.png",
         "app": "images/tool/progen3/app.png",
-        "hero_plain": "images/tool/progen3/hero_plain.png"
+        "hero_plain": "images/tool/progen3/hero_plain.png",
+        "icon": "images/tool/progen3/icon.png"
       }
     },
     "tool/iglm": {
@@ -144,7 +160,8 @@
         "carousel": "images/tool/iglm/carousel.png",
         "app": "images/tool/iglm/app.png",
         "hero": "images/tool/iglm/hero.png",
-        "hero_plain": "images/tool/iglm/hero_plain.png"
+        "hero_plain": "images/tool/iglm/hero_plain.png",
+        "icon": "images/tool/iglm/icon.png"
       }
     },
     "tool/alphafold_db": {
@@ -153,7 +170,8 @@
         "carousel": "images/tool/alphafold_db/carousel.png",
         "hero": "images/tool/alphafold_db/hero.png",
         "app": "images/tool/alphafold_db/app.png",
-        "hero_plain": "images/tool/alphafold_db/hero_plain.png"
+        "hero_plain": "images/tool/alphafold_db/hero_plain.png",
+        "icon": "images/tool/alphafold_db/icon.png"
       }
     },
     "tool/alphamissense_db": {
@@ -162,7 +180,8 @@
         "carousel": "images/tool/alphamissense_db/carousel.png",
         "hero": "images/tool/alphamissense_db/hero.png",
         "app": "images/tool/alphamissense_db/app.png",
-        "hero_plain": "images/tool/alphamissense_db/hero_plain.png"
+        "hero_plain": "images/tool/alphamissense_db/hero_plain.png",
+        "icon": "images/tool/alphamissense_db/icon.png"
       }
     },
     "tool/ccd_lookup": {
@@ -171,7 +190,8 @@
         "carousel": "images/tool/ccd_lookup/carousel.png",
         "hero": "images/tool/ccd_lookup/hero.png",
         "app": "images/tool/ccd_lookup/app.png",
-        "hero_plain": "images/tool/ccd_lookup/hero_plain.png"
+        "hero_plain": "images/tool/ccd_lookup/hero_plain.png",
+        "icon": "images/tool/ccd_lookup/icon.png"
       }
     },
     "tool/ensembl": {
@@ -180,7 +200,8 @@
         "carousel": "images/tool/ensembl/carousel.png",
         "hero": "images/tool/ensembl/hero.png",
         "app": "images/tool/ensembl/app.png",
-        "hero_plain": "images/tool/ensembl/hero_plain.png"
+        "hero_plain": "images/tool/ensembl/hero_plain.png",
+        "icon": "images/tool/ensembl/icon.png"
       }
     },
     "tool/interproscan": {
@@ -189,7 +210,8 @@
         "carousel": "images/tool/interproscan/carousel.png",
         "hero": "images/tool/interproscan/hero.png",
         "app": "images/tool/interproscan/app.png",
-        "hero_plain": "images/tool/interproscan/hero_plain.png"
+        "hero_plain": "images/tool/interproscan/hero_plain.png",
+        "icon": "images/tool/interproscan/icon.png"
       }
     },
     "tool/ncbi": {
@@ -198,7 +220,8 @@
         "carousel": "images/tool/ncbi/carousel.png",
         "hero": "images/tool/ncbi/hero.png",
         "app": "images/tool/ncbi/app.png",
-        "hero_plain": "images/tool/ncbi/hero_plain.png"
+        "hero_plain": "images/tool/ncbi/hero_plain.png",
+        "icon": "images/tool/ncbi/icon.png"
       }
     },
     "tool/paperclip": {
@@ -207,7 +230,8 @@
         "carousel": "images/tool/paperclip/carousel.png",
         "hero": "images/tool/paperclip/hero.png",
         "app": "images/tool/paperclip/app.png",
-        "hero_plain": "images/tool/paperclip/hero_plain.png"
+        "hero_plain": "images/tool/paperclip/hero_plain.png",
+        "icon": "images/tool/paperclip/icon.png"
       }
     },
     "tool/pdb": {
@@ -216,7 +240,8 @@
         "carousel": "images/tool/pdb/carousel.png",
         "hero": "images/tool/pdb/hero.png",
         "app": "images/tool/pdb/app.png",
-        "hero_plain": "images/tool/pdb/hero_plain.png"
+        "hero_plain": "images/tool/pdb/hero_plain.png",
+        "icon": "images/tool/pdb/icon.png"
       }
     },
     "tool/pubchem": {
@@ -225,7 +250,8 @@
         "carousel": "images/tool/pubchem/carousel.png",
         "hero": "images/tool/pubchem/hero.png",
         "app": "images/tool/pubchem/app.png",
-        "hero_plain": "images/tool/pubchem/hero_plain.png"
+        "hero_plain": "images/tool/pubchem/hero_plain.png",
+        "icon": "images/tool/pubchem/icon.png"
       }
     },
     "tool/rfam": {
@@ -234,7 +260,8 @@
         "carousel": "images/tool/rfam/carousel.png",
         "hero": "images/tool/rfam/hero.png",
         "app": "images/tool/rfam/app.png",
-        "hero_plain": "images/tool/rfam/hero_plain.png"
+        "hero_plain": "images/tool/rfam/hero_plain.png",
+        "icon": "images/tool/rfam/icon.png"
       }
     },
     "tool/sequence_fetch": {
@@ -243,7 +270,8 @@
         "carousel": "images/tool/sequence_fetch/carousel.png",
         "hero": "images/tool/sequence_fetch/hero.png",
         "app": "images/tool/sequence_fetch/app.png",
-        "hero_plain": "images/tool/sequence_fetch/hero_plain.png"
+        "hero_plain": "images/tool/sequence_fetch/hero_plain.png",
+        "icon": "images/tool/sequence_fetch/icon.png"
       }
     },
     "tool/synbiohub": {
@@ -252,7 +280,8 @@
         "carousel": "images/tool/synbiohub/carousel.png",
         "app": "images/tool/synbiohub/app.png",
         "hero": "images/tool/synbiohub/hero.png",
-        "hero_plain": "images/tool/synbiohub/hero_plain.png"
+        "hero_plain": "images/tool/synbiohub/hero_plain.png",
+        "icon": "images/tool/synbiohub/icon.png"
       }
     },
     "tool/uniprot": {
@@ -261,7 +290,8 @@
         "carousel": "images/tool/uniprot/carousel.png",
         "hero": "images/tool/uniprot/hero.png",
         "app": "images/tool/uniprot/app.png",
-        "hero_plain": "images/tool/uniprot/hero_plain.png"
+        "hero_plain": "images/tool/uniprot/hero_plain.png",
+        "icon": "images/tool/uniprot/icon.png"
       }
     },
     "tool/europepmc": {
@@ -270,7 +300,8 @@
         "carousel": "images/tool/europepmc/carousel.png",
         "app": "images/tool/europepmc/app.png",
         "hero": "images/tool/europepmc/hero.png",
-        "hero_plain": "images/tool/europepmc/hero_plain.png"
+        "hero_plain": "images/tool/europepmc/hero_plain.png",
+        "icon": "images/tool/europepmc/icon.png"
       }
     },
     "tool/arxiv": {
@@ -279,7 +310,8 @@
         "carousel": "images/tool/arxiv/carousel.png",
         "app": "images/tool/arxiv/app.png",
         "hero": "images/tool/arxiv/hero.png",
-        "hero_plain": "images/tool/arxiv/hero_plain.png"
+        "hero_plain": "images/tool/arxiv/hero_plain.png",
+        "icon": "images/tool/arxiv/icon.png"
       }
     },
     "tool/biorxiv": {
@@ -288,7 +320,8 @@
         "carousel": "images/tool/biorxiv/carousel.png",
         "app": "images/tool/biorxiv/app.png",
         "hero": "images/tool/biorxiv/hero.png",
-        "hero_plain": "images/tool/biorxiv/hero_plain.png"
+        "hero_plain": "images/tool/biorxiv/hero_plain.png",
+        "icon": "images/tool/biorxiv/icon.png"
       }
     },
     "tool/encode": {
@@ -297,7 +330,8 @@
         "carousel": "images/tool/encode/carousel.png",
         "app": "images/tool/encode/app.png",
         "hero": "images/tool/encode/hero.png",
-        "hero_plain": "images/tool/encode/hero_plain.png"
+        "hero_plain": "images/tool/encode/hero_plain.png",
+        "icon": "images/tool/encode/icon.png"
       }
     },
     "tool/netmhcpan": {
@@ -306,7 +340,8 @@
         "carousel": "images/tool/netmhcpan/carousel.png",
         "hero": "images/tool/netmhcpan/hero.png",
         "app": "images/tool/netmhcpan/app.png",
-        "hero_plain": "images/tool/netmhcpan/hero_plain.png"
+        "hero_plain": "images/tool/netmhcpan/hero_plain.png",
+        "icon": "images/tool/netmhcpan/icon.png"
       }
     },
     "tool/crispr_tracr_rna": {
@@ -315,7 +350,8 @@
         "carousel": "images/tool/crispr_tracr_rna/carousel.png",
         "hero": "images/tool/crispr_tracr_rna/hero.png",
         "app": "images/tool/crispr_tracr_rna/app.png",
-        "hero_plain": "images/tool/crispr_tracr_rna/hero_plain.png"
+        "hero_plain": "images/tool/crispr_tracr_rna/hero_plain.png",
+        "icon": "images/tool/crispr_tracr_rna/icon.png"
       }
     },
     "tool/meme": {
@@ -324,7 +360,8 @@
         "carousel": "images/tool/meme/carousel.png",
         "hero": "images/tool/meme/hero.png",
         "app": "images/tool/meme/app.png",
-        "hero_plain": "images/tool/meme/hero_plain.png"
+        "hero_plain": "images/tool/meme/hero_plain.png",
+        "icon": "images/tool/meme/icon.png"
       }
     },
     "tool/minced": {
@@ -333,7 +370,8 @@
         "carousel": "images/tool/minced/carousel.png",
         "hero": "images/tool/minced/hero.png",
         "app": "images/tool/minced/app.png",
-        "hero_plain": "images/tool/minced/hero_plain.png"
+        "hero_plain": "images/tool/minced/hero_plain.png",
+        "icon": "images/tool/minced/icon.png"
       }
     },
     "tool/miranda": {
@@ -342,7 +380,8 @@
         "carousel": "images/tool/miranda/carousel.png",
         "hero": "images/tool/miranda/hero.png",
         "app": "images/tool/miranda/app.png",
-        "hero_plain": "images/tool/miranda/hero_plain.png"
+        "hero_plain": "images/tool/miranda/hero_plain.png",
+        "icon": "images/tool/miranda/icon.png"
       }
     },
     "tool/promoter_calculator": {
@@ -351,7 +390,8 @@
         "carousel": "images/tool/promoter_calculator/carousel.png",
         "hero": "images/tool/promoter_calculator/hero.png",
         "app": "images/tool/promoter_calculator/app.png",
-        "hero_plain": "images/tool/promoter_calculator/hero_plain.png"
+        "hero_plain": "images/tool/promoter_calculator/hero_plain.png",
+        "icon": "images/tool/promoter_calculator/icon.png"
       }
     },
     "tool/pyhmmer": {
@@ -360,7 +400,8 @@
         "carousel": "images/tool/pyhmmer/carousel.png",
         "hero": "images/tool/pyhmmer/hero.png",
         "app": "images/tool/pyhmmer/app.png",
-        "hero_plain": "images/tool/pyhmmer/hero_plain.png"
+        "hero_plain": "images/tool/pyhmmer/hero_plain.png",
+        "icon": "images/tool/pyhmmer/icon.png"
       }
     },
     "tool/crispr_guides": {
@@ -369,7 +410,8 @@
         "carousel": "images/tool/crispr_guides/carousel.png",
         "app": "images/tool/crispr_guides/app.png",
         "hero": "images/tool/crispr_guides/hero.png",
-        "hero_plain": "images/tool/crispr_guides/hero_plain.png"
+        "hero_plain": "images/tool/crispr_guides/hero_plain.png",
+        "icon": "images/tool/crispr_guides/icon.png"
       }
     },
     "tool/caliby": {
@@ -378,7 +420,8 @@
         "carousel": "images/tool/caliby/carousel.png",
         "app": "images/tool/caliby/app.png",
         "hero": "images/tool/caliby/hero.png",
-        "hero_plain": "images/tool/caliby/hero_plain.png"
+        "hero_plain": "images/tool/caliby/hero_plain.png",
+        "icon": "images/tool/caliby/icon.png"
       }
     },
     "tool/esm_if1": {
@@ -387,7 +430,8 @@
         "carousel": "images/tool/esm_if1/carousel.png",
         "hero": "images/tool/esm_if1/hero.png",
         "app": "images/tool/esm_if1/app.png",
-        "hero_plain": "images/tool/esm_if1/hero_plain.png"
+        "hero_plain": "images/tool/esm_if1/hero_plain.png",
+        "icon": "images/tool/esm_if1/icon.png"
       }
     },
     "tool/fampnn": {
@@ -396,7 +440,8 @@
         "carousel": "images/tool/fampnn/carousel.png",
         "hero": "images/tool/fampnn/hero.png",
         "app": "images/tool/fampnn/app.png",
-        "hero_plain": "images/tool/fampnn/hero_plain.png"
+        "hero_plain": "images/tool/fampnn/hero_plain.png",
+        "icon": "images/tool/fampnn/icon.png"
       }
     },
     "tool/ligandmpnn": {
@@ -405,7 +450,8 @@
         "carousel": "images/tool/ligandmpnn/carousel.png",
         "hero": "images/tool/ligandmpnn/hero.png",
         "app": "images/tool/ligandmpnn/app.png",
-        "hero_plain": "images/tool/ligandmpnn/hero_plain.png"
+        "hero_plain": "images/tool/ligandmpnn/hero_plain.png",
+        "icon": "images/tool/ligandmpnn/icon.png"
       }
     },
     "tool/proteinmpnn": {
@@ -414,7 +460,8 @@
         "carousel": "images/tool/proteinmpnn/carousel.png",
         "hero": "images/tool/proteinmpnn/hero.png",
         "app": "images/tool/proteinmpnn/app.png",
-        "hero_plain": "images/tool/proteinmpnn/hero_plain.png"
+        "hero_plain": "images/tool/proteinmpnn/hero_plain.png",
+        "icon": "images/tool/proteinmpnn/icon.png"
       }
     },
     "tool/ablang": {
@@ -423,7 +470,8 @@
         "carousel": "images/tool/ablang/carousel.png",
         "hero": "images/tool/ablang/hero.png",
         "app": "images/tool/ablang/app.png",
-        "hero_plain": "images/tool/ablang/hero_plain.png"
+        "hero_plain": "images/tool/ablang/hero_plain.png",
+        "icon": "images/tool/ablang/icon.png"
       }
     },
     "tool/esm2": {
@@ -432,7 +480,8 @@
         "carousel": "images/tool/esm2/carousel.png",
         "hero": "images/tool/esm2/hero.png",
         "app": "images/tool/esm2/app.png",
-        "hero_plain": "images/tool/esm2/hero_plain.png"
+        "hero_plain": "images/tool/esm2/hero_plain.png",
+        "icon": "images/tool/esm2/icon.png"
       }
     },
     "tool/esm3": {
@@ -441,7 +490,8 @@
         "carousel": "images/tool/esm3/carousel.png",
         "hero": "images/tool/esm3/hero.png",
         "app": "images/tool/esm3/app.png",
-        "hero_plain": "images/tool/esm3/hero_plain.png"
+        "hero_plain": "images/tool/esm3/hero_plain.png",
+        "icon": "images/tool/esm3/icon.png"
       }
     },
     "tool/esmc": {
@@ -450,7 +500,8 @@
         "carousel": "images/tool/esmc/carousel.png",
         "hero": "images/tool/esmc/hero.png",
         "app": "images/tool/esmc/app.png",
-        "hero_plain": "images/tool/esmc/hero_plain.png"
+        "hero_plain": "images/tool/esmc/hero_plain.png",
+        "icon": "images/tool/esmc/icon.png"
       }
     },
     "tool/glm2": {
@@ -459,7 +510,8 @@
         "carousel": "images/tool/glm2/carousel.png",
         "hero": "images/tool/glm2/hero.png",
         "app": "images/tool/glm2/app.png",
-        "hero_plain": "images/tool/glm2/hero_plain.png"
+        "hero_plain": "images/tool/glm2/hero_plain.png",
+        "icon": "images/tool/glm2/icon.png"
       }
     },
     "tool/minerva": {
@@ -468,7 +520,8 @@
         "carousel": "images/tool/minerva/carousel.png",
         "hero": "images/tool/minerva/hero.png",
         "app": "images/tool/minerva/app.png",
-        "hero_plain": "images/tool/minerva/hero_plain.png"
+        "hero_plain": "images/tool/minerva/hero_plain.png",
+        "icon": "images/tool/minerva/icon.png"
       }
     },
     "tool/random_nucleotide": {
@@ -477,7 +530,8 @@
         "carousel": "images/tool/random_nucleotide/carousel.png",
         "hero": "images/tool/random_nucleotide/hero.png",
         "app": "images/tool/random_nucleotide/app.png",
-        "hero_plain": "images/tool/random_nucleotide/hero_plain.png"
+        "hero_plain": "images/tool/random_nucleotide/hero_plain.png",
+        "icon": "images/tool/random_nucleotide/icon.png"
       }
     },
     "tool/random_protein": {
@@ -486,7 +540,8 @@
         "carousel": "images/tool/random_protein/carousel.png",
         "hero": "images/tool/random_protein/hero.png",
         "app": "images/tool/random_protein/app.png",
-        "hero_plain": "images/tool/random_protein/hero_plain.png"
+        "hero_plain": "images/tool/random_protein/hero_plain.png",
+        "icon": "images/tool/random_protein/icon.png"
       }
     },
     "tool/orfipy": {
@@ -495,7 +550,8 @@
         "carousel": "images/tool/orfipy/carousel.png",
         "hero": "images/tool/orfipy/hero.png",
         "app": "images/tool/orfipy/app.png",
-        "hero_plain": "images/tool/orfipy/hero_plain.png"
+        "hero_plain": "images/tool/orfipy/hero_plain.png",
+        "icon": "images/tool/orfipy/icon.png"
       }
     },
     "tool/prodigal": {
@@ -504,7 +560,8 @@
         "carousel": "images/tool/prodigal/carousel.png",
         "hero": "images/tool/prodigal/hero.png",
         "app": "images/tool/prodigal/app.png",
-        "hero_plain": "images/tool/prodigal/hero_plain.png"
+        "hero_plain": "images/tool/prodigal/hero_plain.png",
+        "icon": "images/tool/prodigal/icon.png"
       }
     },
     "tool/pangolin": {
@@ -513,7 +570,8 @@
         "carousel": "images/tool/pangolin/carousel.png",
         "hero": "images/tool/pangolin/hero.png",
         "app": "images/tool/pangolin/app.png",
-        "hero_plain": "images/tool/pangolin/hero_plain.png"
+        "hero_plain": "images/tool/pangolin/hero_plain.png",
+        "icon": "images/tool/pangolin/icon.png"
       }
     },
     "tool/splice_transformer": {
@@ -522,7 +580,8 @@
         "carousel": "images/tool/splice_transformer/carousel.png",
         "hero": "images/tool/splice_transformer/hero.png",
         "app": "images/tool/splice_transformer/app.png",
-        "hero_plain": "images/tool/splice_transformer/hero_plain.png"
+        "hero_plain": "images/tool/splice_transformer/hero_plain.png",
+        "icon": "images/tool/splice_transformer/icon.png"
       }
     },
     "tool/spliceai": {
@@ -531,7 +590,8 @@
         "carousel": "images/tool/spliceai/carousel.png",
         "hero": "images/tool/spliceai/hero.png",
         "app": "images/tool/spliceai/app.png",
-        "hero_plain": "images/tool/spliceai/hero_plain.png"
+        "hero_plain": "images/tool/spliceai/hero_plain.png",
+        "icon": "images/tool/spliceai/icon.png"
       }
     },
     "tool/spliceai2": {
@@ -540,7 +600,8 @@
         "carousel": "images/tool/spliceai2/carousel.png",
         "hero": "images/tool/spliceai2/hero.png",
         "app": "images/tool/spliceai2/app.png",
-        "hero_plain": "images/tool/spliceai2/hero_plain.png"
+        "hero_plain": "images/tool/spliceai2/hero_plain.png",
+        "icon": "images/tool/spliceai2/icon.png"
       }
     },
     "tool/blast": {
@@ -549,7 +610,8 @@
         "carousel": "images/tool/blast/carousel.png",
         "app": "images/tool/blast/app.png",
         "hero": "images/tool/blast/hero.png",
-        "hero_plain": "images/tool/blast/hero_plain.png"
+        "hero_plain": "images/tool/blast/hero_plain.png",
+        "icon": "images/tool/blast/icon.png"
       }
     },
     "tool/mafft": {
@@ -558,7 +620,8 @@
         "carousel": "images/tool/mafft/carousel.png",
         "hero": "images/tool/mafft/hero.png",
         "app": "images/tool/mafft/app.png",
-        "hero_plain": "images/tool/mafft/hero_plain.png"
+        "hero_plain": "images/tool/mafft/hero_plain.png",
+        "icon": "images/tool/mafft/icon.png"
       }
     },
     "tool/mmseqs2": {
@@ -567,7 +630,8 @@
         "carousel": "images/tool/mmseqs2/carousel.png",
         "hero": "images/tool/mmseqs2/hero.png",
         "app": "images/tool/mmseqs2/app.png",
-        "hero_plain": "images/tool/mmseqs2/hero_plain.png"
+        "hero_plain": "images/tool/mmseqs2/hero_plain.png",
+        "icon": "images/tool/mmseqs2/icon.png"
       }
     },
     "tool/crispritz": {
@@ -576,7 +640,8 @@
         "carousel": "images/tool/crispritz/carousel.png",
         "app": "images/tool/crispritz/app.png",
         "hero": "images/tool/crispritz/hero.png",
-        "hero_plain": "images/tool/crispritz/hero_plain.png"
+        "hero_plain": "images/tool/crispritz/hero_plain.png",
+        "icon": "images/tool/crispritz/icon.png"
       }
     },
     "tool/alphagenome": {
@@ -585,7 +650,8 @@
         "carousel": "images/tool/alphagenome/carousel.png",
         "hero": "images/tool/alphagenome/hero.png",
         "app": "images/tool/alphagenome/app.png",
-        "hero_plain": "images/tool/alphagenome/hero_plain.png"
+        "hero_plain": "images/tool/alphagenome/hero_plain.png",
+        "icon": "images/tool/alphagenome/icon.png"
       }
     },
     "tool/borzoi": {
@@ -594,7 +660,8 @@
         "carousel": "images/tool/borzoi/carousel.png",
         "hero": "images/tool/borzoi/hero.png",
         "app": "images/tool/borzoi/app.png",
-        "hero_plain": "images/tool/borzoi/hero_plain.png"
+        "hero_plain": "images/tool/borzoi/hero_plain.png",
+        "icon": "images/tool/borzoi/icon.png"
       }
     },
     "tool/deeppbs_specificity": {
@@ -603,7 +670,8 @@
         "carousel": "images/tool/deeppbs_specificity/carousel.png",
         "app": "images/tool/deeppbs_specificity/app.png",
         "hero": "images/tool/deeppbs_specificity/hero.png",
-        "hero_plain": "images/tool/deeppbs_specificity/hero_plain.png"
+        "hero_plain": "images/tool/deeppbs_specificity/hero_plain.png",
+        "icon": "images/tool/deeppbs_specificity/icon.png"
       }
     },
     "tool/enformer": {
@@ -612,7 +680,8 @@
         "carousel": "images/tool/enformer/carousel.png",
         "hero": "images/tool/enformer/hero.png",
         "app": "images/tool/enformer/app.png",
-        "hero_plain": "images/tool/enformer/hero_plain.png"
+        "hero_plain": "images/tool/enformer/hero_plain.png",
+        "icon": "images/tool/enformer/icon.png"
       }
     },
     "tool/genomic_intelligence": {
@@ -621,7 +690,8 @@
         "carousel": "images/tool/genomic_intelligence/carousel.png",
         "hero": "images/tool/genomic_intelligence/hero.png",
         "app": "images/tool/genomic_intelligence/app.png",
-        "hero_plain": "images/tool/genomic_intelligence/hero_plain.png"
+        "hero_plain": "images/tool/genomic_intelligence/hero_plain.png",
+        "icon": "images/tool/genomic_intelligence/icon.png"
       }
     },
     "tool/malinois": {
@@ -630,7 +700,8 @@
         "carousel": "images/tool/malinois/carousel.png",
         "hero": "images/tool/malinois/hero.png",
         "app": "images/tool/malinois/app.png",
-        "hero_plain": "images/tool/malinois/hero_plain.png"
+        "hero_plain": "images/tool/malinois/hero_plain.png",
+        "icon": "images/tool/malinois/icon.png"
       }
     },
     "tool/na_mpnn_specificity": {
@@ -639,7 +710,8 @@
         "carousel": "images/tool/na_mpnn_specificity/carousel.png",
         "app": "images/tool/na_mpnn_specificity/app.png",
         "hero": "images/tool/na_mpnn_specificity/hero.png",
-        "hero_plain": "images/tool/na_mpnn_specificity/hero_plain.png"
+        "hero_plain": "images/tool/na_mpnn_specificity/hero_plain.png",
+        "icon": "images/tool/na_mpnn_specificity/icon.png"
       }
     },
     "tool/parade": {
@@ -648,7 +720,8 @@
         "carousel": "images/tool/parade/carousel.png",
         "hero": "images/tool/parade/hero.png",
         "app": "images/tool/parade/app.png",
-        "hero_plain": "images/tool/parade/hero_plain.png"
+        "hero_plain": "images/tool/parade/hero_plain.png",
+        "icon": "images/tool/parade/icon.png"
       }
     },
     "tool/puffin": {
@@ -657,7 +730,8 @@
         "carousel": "images/tool/puffin/carousel.png",
         "hero": "images/tool/puffin/hero.png",
         "app": "images/tool/puffin/app.png",
-        "hero_plain": "images/tool/puffin/hero_plain.png"
+        "hero_plain": "images/tool/puffin/hero_plain.png",
+        "icon": "images/tool/puffin/icon.png"
       }
     },
     "tool/segmasker": {
@@ -666,7 +740,8 @@
         "carousel": "images/tool/segmasker/carousel.png",
         "app": "images/tool/segmasker/app.png",
         "hero": "images/tool/segmasker/hero.png",
-        "hero_plain": "images/tool/segmasker/hero_plain.png"
+        "hero_plain": "images/tool/segmasker/hero_plain.png",
+        "icon": "images/tool/segmasker/icon.png"
       }
     },
     "tool/rs3": {
@@ -675,7 +750,8 @@
         "carousel": "images/tool/rs3/carousel.png",
         "app": "images/tool/rs3/app.png",
         "hero": "images/tool/rs3/hero.png",
-        "hero_plain": "images/tool/rs3/hero_plain.png"
+        "hero_plain": "images/tool/rs3/hero_plain.png",
+        "icon": "images/tool/rs3/icon.png"
       }
     },
     "tool/foldmason": {
@@ -684,7 +760,8 @@
         "carousel": "images/tool/foldmason/carousel.png",
         "hero": "images/tool/foldmason/hero.png",
         "app": "images/tool/foldmason/app.png",
-        "hero_plain": "images/tool/foldmason/hero_plain.png"
+        "hero_plain": "images/tool/foldmason/hero_plain.png",
+        "icon": "images/tool/foldmason/icon.png"
       }
     },
     "tool/foldseek": {
@@ -693,7 +770,8 @@
         "carousel": "images/tool/foldseek/carousel.png",
         "hero": "images/tool/foldseek/hero.png",
         "app": "images/tool/foldseek/app.png",
-        "hero_plain": "images/tool/foldseek/hero_plain.png"
+        "hero_plain": "images/tool/foldseek/hero_plain.png",
+        "icon": "images/tool/foldseek/icon.png"
       }
     },
     "tool/pymol_rmsd": {
@@ -702,7 +780,8 @@
         "carousel": "images/tool/pymol_rmsd/carousel.png",
         "hero": "images/tool/pymol_rmsd/hero.png",
         "app": "images/tool/pymol_rmsd/app.png",
-        "hero_plain": "images/tool/pymol_rmsd/hero_plain.png"
+        "hero_plain": "images/tool/pymol_rmsd/hero_plain.png",
+        "icon": "images/tool/pymol_rmsd/icon.png"
       }
     },
     "tool/tmalign": {
@@ -711,7 +790,8 @@
         "carousel": "images/tool/tmalign/carousel.png",
         "hero": "images/tool/tmalign/hero.png",
         "app": "images/tool/tmalign/app.png",
-        "hero_plain": "images/tool/tmalign/hero_plain.png"
+        "hero_plain": "images/tool/tmalign/hero_plain.png",
+        "icon": "images/tool/tmalign/icon.png"
       }
     },
     "tool/usalign": {
@@ -720,7 +800,8 @@
         "carousel": "images/tool/usalign/carousel.png",
         "hero": "images/tool/usalign/hero.png",
         "app": "images/tool/usalign/app.png",
-        "hero_plain": "images/tool/usalign/hero_plain.png"
+        "hero_plain": "images/tool/usalign/hero_plain.png",
+        "icon": "images/tool/usalign/icon.png"
       }
     },
     "tool/rfdiffusion3": {
@@ -729,7 +810,8 @@
         "carousel": "images/tool/rfdiffusion3/carousel.png",
         "hero": "images/tool/rfdiffusion3/hero.png",
         "app": "images/tool/rfdiffusion3/app.png",
-        "hero_plain": "images/tool/rfdiffusion3/hero_plain.png"
+        "hero_plain": "images/tool/rfdiffusion3/hero_plain.png",
+        "icon": "images/tool/rfdiffusion3/icon.png"
       }
     },
     "tool/rfd4": {
@@ -738,7 +820,8 @@
         "carousel": "images/tool/rfd4/carousel.png",
         "app": "images/tool/rfd4/app.png",
         "hero": "images/tool/rfd4/hero.png",
-        "hero_plain": "images/tool/rfd4/hero_plain.png"
+        "hero_plain": "images/tool/rfd4/hero_plain.png",
+        "icon": "images/tool/rfd4/icon.png"
       }
     },
     "tool/bioemu": {
@@ -747,7 +830,8 @@
         "carousel": "images/tool/bioemu/carousel.png",
         "hero": "images/tool/bioemu/hero.png",
         "app": "images/tool/bioemu/app.png",
-        "hero_plain": "images/tool/bioemu/hero_plain.png"
+        "hero_plain": "images/tool/bioemu/hero_plain.png",
+        "icon": "images/tool/bioemu/icon.png"
       }
     },
     "tool/alphafold2": {
@@ -756,7 +840,8 @@
         "carousel": "images/tool/alphafold2/carousel.png",
         "hero": "images/tool/alphafold2/hero.png",
         "app": "images/tool/alphafold2/app.png",
-        "hero_plain": "images/tool/alphafold2/hero_plain.png"
+        "hero_plain": "images/tool/alphafold2/hero_plain.png",
+        "icon": "images/tool/alphafold2/icon.png"
       }
     },
     "tool/alphafold3": {
@@ -765,7 +850,8 @@
         "carousel": "images/tool/alphafold3/carousel.png",
         "hero": "images/tool/alphafold3/hero.png",
         "app": "images/tool/alphafold3/app.png",
-        "hero_plain": "images/tool/alphafold3/hero_plain.png"
+        "hero_plain": "images/tool/alphafold3/hero_plain.png",
+        "icon": "images/tool/alphafold3/icon.png"
       }
     },
     "tool/boltz2": {
@@ -774,7 +860,8 @@
         "carousel": "images/tool/boltz2/carousel.png",
         "hero": "images/tool/boltz2/hero.png",
         "app": "images/tool/boltz2/app.png",
-        "hero_plain": "images/tool/boltz2/hero_plain.png"
+        "hero_plain": "images/tool/boltz2/hero_plain.png",
+        "icon": "images/tool/boltz2/icon.png"
       }
     },
     "tool/chai1": {
@@ -783,7 +870,8 @@
         "carousel": "images/tool/chai1/carousel.png",
         "hero": "images/tool/chai1/hero.png",
         "app": "images/tool/chai1/app.png",
-        "hero_plain": "images/tool/chai1/hero_plain.png"
+        "hero_plain": "images/tool/chai1/hero_plain.png",
+        "icon": "images/tool/chai1/icon.png"
       }
     },
     "tool/esmfold": {
@@ -792,7 +880,8 @@
         "carousel": "images/tool/esmfold/carousel.png",
         "hero": "images/tool/esmfold/hero.png",
         "app": "images/tool/esmfold/app.png",
-        "hero_plain": "images/tool/esmfold/hero_plain.png"
+        "hero_plain": "images/tool/esmfold/hero_plain.png",
+        "icon": "images/tool/esmfold/icon.png"
       }
     },
     "tool/esmfold2": {
@@ -801,7 +890,8 @@
         "carousel": "images/tool/esmfold2/carousel.png",
         "hero": "images/tool/esmfold2/hero.png",
         "app": "images/tool/esmfold2/app.png",
-        "hero_plain": "images/tool/esmfold2/hero_plain.png"
+        "hero_plain": "images/tool/esmfold2/hero_plain.png",
+        "icon": "images/tool/esmfold2/icon.png"
       }
     },
     "tool/opendde": {
@@ -810,7 +900,8 @@
         "carousel": "images/tool/opendde/carousel.png",
         "hero": "images/tool/opendde/hero.png",
         "app": "images/tool/opendde/app.png",
-        "hero_plain": "images/tool/opendde/hero_plain.png"
+        "hero_plain": "images/tool/opendde/hero_plain.png",
+        "icon": "images/tool/opendde/icon.png"
       }
     },
     "tool/opendde_v2": {
@@ -819,7 +910,8 @@
         "carousel": "images/tool/opendde_v2/carousel.png",
         "app": "images/tool/opendde_v2/app.png",
         "hero": "images/tool/opendde_v2/hero.png",
-        "hero_plain": "images/tool/opendde_v2/hero_plain.png"
+        "hero_plain": "images/tool/opendde_v2/hero_plain.png",
+        "icon": "images/tool/opendde_v2/icon.png"
       }
     },
     "tool/protenix": {
@@ -828,7 +920,8 @@
         "carousel": "images/tool/protenix/carousel.png",
         "hero": "images/tool/protenix/hero.png",
         "app": "images/tool/protenix/app.png",
-        "hero_plain": "images/tool/protenix/hero_plain.png"
+        "hero_plain": "images/tool/protenix/hero_plain.png",
+        "icon": "images/tool/protenix/icon.png"
       }
     },
     "tool/rf3": {
@@ -837,7 +930,8 @@
         "carousel": "images/tool/rf3/carousel.png",
         "hero": "images/tool/rf3/hero.png",
         "app": "images/tool/rf3/app.png",
-        "hero_plain": "images/tool/rf3/hero_plain.png"
+        "hero_plain": "images/tool/rf3/hero_plain.png",
+        "icon": "images/tool/rf3/icon.png"
       }
     },
     "tool/viennarna": {
@@ -846,7 +940,8 @@
         "carousel": "images/tool/viennarna/carousel.png",
         "hero": "images/tool/viennarna/hero.png",
         "app": "images/tool/viennarna/app.png",
-        "hero_plain": "images/tool/viennarna/hero_plain.png"
+        "hero_plain": "images/tool/viennarna/hero_plain.png",
+        "icon": "images/tool/viennarna/icon.png"
       }
     },
     "tool/x3dna": {
@@ -855,7 +950,8 @@
         "carousel": "images/tool/x3dna/carousel.png",
         "hero": "images/tool/x3dna/hero.png",
         "app": "images/tool/x3dna/app.png",
-        "hero_plain": "images/tool/x3dna/hero_plain.png"
+        "hero_plain": "images/tool/x3dna/hero_plain.png",
+        "icon": "images/tool/x3dna/icon.png"
       }
     },
     "tool/mol1": {
@@ -864,7 +960,8 @@
         "carousel": "images/tool/mol1/carousel.png",
         "app": "images/tool/mol1/app.png",
         "hero": "images/tool/mol1/hero.png",
-        "hero_plain": "images/tool/mol1/hero_plain.png"
+        "hero_plain": "images/tool/mol1/hero_plain.png",
+        "icon": "images/tool/mol1/icon.png"
       }
     },
     "tool/dssp": {
@@ -873,7 +970,8 @@
         "carousel": "images/tool/dssp/carousel.png",
         "hero": "images/tool/dssp/hero.png",
         "app": "images/tool/dssp/app.png",
-        "hero_plain": "images/tool/dssp/hero_plain.png"
+        "hero_plain": "images/tool/dssp/hero_plain.png",
+        "icon": "images/tool/dssp/icon.png"
       }
     },
     "tool/ipsae": {
@@ -882,7 +980,8 @@
         "carousel": "images/tool/ipsae/carousel.png",
         "hero": "images/tool/ipsae/hero.png",
         "app": "images/tool/ipsae/app.png",
-        "hero_plain": "images/tool/ipsae/hero_plain.png"
+        "hero_plain": "images/tool/ipsae/hero_plain.png",
+        "icon": "images/tool/ipsae/icon.png"
       }
     },
     "tool/metal3d": {
@@ -891,7 +990,8 @@
         "carousel": "images/tool/metal3d/carousel.png",
         "app": "images/tool/metal3d/app.png",
         "hero": "images/tool/metal3d/hero.png",
-        "hero_plain": "images/tool/metal3d/hero_plain.png"
+        "hero_plain": "images/tool/metal3d/hero_plain.png",
+        "icon": "images/tool/metal3d/icon.png"
       }
     },
     "tool/pdockq2": {
@@ -900,7 +1000,8 @@
         "carousel": "images/tool/pdockq2/carousel.png",
         "hero": "images/tool/pdockq2/hero.png",
         "app": "images/tool/pdockq2/app.png",
-        "hero_plain": "images/tool/pdockq2/hero_plain.png"
+        "hero_plain": "images/tool/pdockq2/hero_plain.png",
+        "icon": "images/tool/pdockq2/icon.png"
       }
     },
     "tool/pyrosetta": {
@@ -909,7 +1010,8 @@
         "carousel": "images/tool/pyrosetta/carousel.png",
         "hero": "images/tool/pyrosetta/hero.png",
         "app": "images/tool/pyrosetta/app.png",
-        "hero_plain": "images/tool/pyrosetta/hero_plain.png"
+        "hero_plain": "images/tool/pyrosetta/hero_plain.png",
+        "icon": "images/tool/pyrosetta/icon.png"
       }
     },
     "tool/structure_metrics": {
@@ -918,763 +1020,872 @@
         "carousel": "images/tool/structure_metrics/carousel.png",
         "hero": "images/tool/structure_metrics/hero.png",
         "app": "images/tool/structure_metrics/app.png",
-        "hero_plain": "images/tool/structure_metrics/hero_plain.png"
+        "hero_plain": "images/tool/structure_metrics/hero_plain.png",
+        "icon": "images/tool/structure_metrics/icon.png"
       }
     },
     "constraint/balanced-aa": {
       "variants": {
         "social": "images/constraint/balanced-aa/social.png",
         "carousel": "images/constraint/balanced-aa/carousel.png",
-        "hero": "images/constraint/balanced-aa/hero.png"
+        "hero": "images/constraint/balanced-aa/hero.png",
+        "icon": "images/constraint/balanced-aa/icon.png"
       }
     },
     "constraint/overall-protein-quality": {
       "variants": {
         "social": "images/constraint/overall-protein-quality/social.png",
         "carousel": "images/constraint/overall-protein-quality/carousel.png",
-        "hero": "images/constraint/overall-protein-quality/hero.png"
+        "hero": "images/constraint/overall-protein-quality/hero.png",
+        "icon": "images/constraint/overall-protein-quality/icon.png"
       }
     },
     "constraint/protein-complexity": {
       "variants": {
         "social": "images/constraint/protein-complexity/social.png",
         "carousel": "images/constraint/protein-complexity/carousel.png",
-        "hero": "images/constraint/protein-complexity/hero.png"
+        "hero": "images/constraint/protein-complexity/hero.png",
+        "icon": "images/constraint/protein-complexity/icon.png"
       }
     },
     "constraint/protein-diversity": {
       "variants": {
         "social": "images/constraint/protein-diversity/social.png",
         "carousel": "images/constraint/protein-diversity/carousel.png",
-        "hero": "images/constraint/protein-diversity/hero.png"
+        "hero": "images/constraint/protein-diversity/hero.png",
+        "icon": "images/constraint/protein-diversity/icon.png"
       }
     },
     "constraint/protein-domain": {
       "variants": {
         "social": "images/constraint/protein-domain/social.png",
         "carousel": "images/constraint/protein-domain/carousel.png",
-        "hero": "images/constraint/protein-domain/hero.png"
+        "hero": "images/constraint/protein-domain/hero.png",
+        "icon": "images/constraint/protein-domain/icon.png"
       }
     },
     "constraint/protein-length": {
       "variants": {
         "social": "images/constraint/protein-length/social.png",
         "carousel": "images/constraint/protein-length/carousel.png",
-        "hero": "images/constraint/protein-length/hero.png"
+        "hero": "images/constraint/protein-length/hero.png",
+        "icon": "images/constraint/protein-length/icon.png"
       }
     },
     "constraint/protein-max-identity": {
       "variants": {
         "social": "images/constraint/protein-max-identity/social.png",
         "carousel": "images/constraint/protein-max-identity/carousel.png",
-        "hero": "images/constraint/protein-max-identity/hero.png"
+        "hero": "images/constraint/protein-max-identity/hero.png",
+        "icon": "images/constraint/protein-max-identity/icon.png"
       }
     },
     "constraint/protein-nearest-neighbor-gap-gini": {
       "variants": {
         "social": "images/constraint/protein-nearest-neighbor-gap-gini/social.png",
         "carousel": "images/constraint/protein-nearest-neighbor-gap-gini/carousel.png",
-        "hero": "images/constraint/protein-nearest-neighbor-gap-gini/hero.png"
+        "hero": "images/constraint/protein-nearest-neighbor-gap-gini/hero.png",
+        "icon": "images/constraint/protein-nearest-neighbor-gap-gini/icon.png"
       }
     },
     "constraint/protein-profile-hmm": {
       "variants": {
         "social": "images/constraint/protein-profile-hmm/social.png",
         "carousel": "images/constraint/protein-profile-hmm/carousel.png",
-        "hero": "images/constraint/protein-profile-hmm/hero.png"
+        "hero": "images/constraint/protein-profile-hmm/hero.png",
+        "icon": "images/constraint/protein-profile-hmm/icon.png"
       }
     },
     "constraint/protein-repetitiveness": {
       "variants": {
         "social": "images/constraint/protein-repetitiveness/social.png",
         "carousel": "images/constraint/protein-repetitiveness/carousel.png",
-        "hero": "images/constraint/protein-repetitiveness/hero.png"
+        "hero": "images/constraint/protein-repetitiveness/hero.png",
+        "icon": "images/constraint/protein-repetitiveness/icon.png"
       }
     },
     "constraint/af3-chain-pair-prot-dna-iptm": {
       "variants": {
         "social": "images/constraint/af3-chain-pair-prot-dna-iptm/social.png",
         "carousel": "images/constraint/af3-chain-pair-prot-dna-iptm/carousel.png",
-        "hero": "images/constraint/af3-chain-pair-prot-dna-iptm/hero.png"
+        "hero": "images/constraint/af3-chain-pair-prot-dna-iptm/hero.png",
+        "icon": "images/constraint/af3-chain-pair-prot-dna-iptm/icon.png"
       }
     },
     "constraint/af3-offtarget-iptm-specificity": {
       "variants": {
         "social": "images/constraint/af3-offtarget-iptm-specificity/social.png",
         "carousel": "images/constraint/af3-offtarget-iptm-specificity/carousel.png",
-        "hero": "images/constraint/af3-offtarget-iptm-specificity/hero.png"
+        "hero": "images/constraint/af3-offtarget-iptm-specificity/hero.png",
+        "icon": "images/constraint/af3-offtarget-iptm-specificity/icon.png"
       }
     },
     "constraint/boltz2-binding-strength": {
       "variants": {
         "social": "images/constraint/boltz2-binding-strength/social.png",
         "carousel": "images/constraint/boltz2-binding-strength/carousel.png",
-        "hero": "images/constraint/boltz2-binding-strength/hero.png"
+        "hero": "images/constraint/boltz2-binding-strength/hero.png",
+        "icon": "images/constraint/boltz2-binding-strength/icon.png"
       }
     },
     "constraint/consensus-operator-specificity": {
       "variants": {
         "social": "images/constraint/consensus-operator-specificity/social.png",
         "carousel": "images/constraint/consensus-operator-specificity/carousel.png",
-        "hero": "images/constraint/consensus-operator-specificity/hero.png"
+        "hero": "images/constraint/consensus-operator-specificity/hero.png",
+        "icon": "images/constraint/consensus-operator-specificity/icon.png"
       }
     },
     "constraint/dbp-design-metrics": {
       "variants": {
         "social": "images/constraint/dbp-design-metrics/social.png",
         "carousel": "images/constraint/dbp-design-metrics/carousel.png",
-        "hero": "images/constraint/dbp-design-metrics/hero.png"
+        "hero": "images/constraint/dbp-design-metrics/hero.png",
+        "icon": "images/constraint/dbp-design-metrics/icon.png"
       }
     },
     "constraint/dna-base-contact-quality": {
       "variants": {
         "social": "images/constraint/dna-base-contact-quality/social.png",
         "carousel": "images/constraint/dna-base-contact-quality/carousel.png",
-        "hero": "images/constraint/dna-base-contact-quality/hero.png"
+        "hero": "images/constraint/dna-base-contact-quality/hero.png",
+        "icon": "images/constraint/dna-base-contact-quality/icon.png"
       }
     },
     "constraint/dna-motif-contact-count": {
       "variants": {
         "social": "images/constraint/dna-motif-contact-count/social.png",
         "carousel": "images/constraint/dna-motif-contact-count/carousel.png",
-        "hero": "images/constraint/dna-motif-contact-count/hero.png"
+        "hero": "images/constraint/dna-motif-contact-count/hero.png",
+        "icon": "images/constraint/dna-motif-contact-count/icon.png"
       }
     },
     "constraint/na-mpnn-motif-specificity": {
       "variants": {
         "social": "images/constraint/na-mpnn-motif-specificity/social.png",
         "carousel": "images/constraint/na-mpnn-motif-specificity/carousel.png",
-        "hero": "images/constraint/na-mpnn-motif-specificity/hero.png"
+        "hero": "images/constraint/na-mpnn-motif-specificity/hero.png",
+        "icon": "images/constraint/na-mpnn-motif-specificity/icon.png"
       }
     },
     "constraint/deeppbs-motif-specificity": {
       "variants": {
         "social": "images/constraint/deeppbs-motif-specificity/social.png",
         "carousel": "images/constraint/deeppbs-motif-specificity/carousel.png",
-        "hero": "images/constraint/deeppbs-motif-specificity/hero.png"
+        "hero": "images/constraint/deeppbs-motif-specificity/hero.png",
+        "icon": "images/constraint/deeppbs-motif-specificity/icon.png"
       }
     },
     "constraint/dna-phosphate-contact": {
       "variants": {
         "social": "images/constraint/dna-phosphate-contact/social.png",
         "carousel": "images/constraint/dna-phosphate-contact/carousel.png",
-        "hero": "images/constraint/dna-phosphate-contact/hero.png"
+        "hero": "images/constraint/dna-phosphate-contact/hero.png",
+        "icon": "images/constraint/dna-phosphate-contact/icon.png"
       }
     },
     "constraint/gyration-radius": {
       "variants": {
         "social": "images/constraint/gyration-radius/social.png",
         "carousel": "images/constraint/gyration-radius/carousel.png",
-        "hero": "images/constraint/gyration-radius/hero.png"
+        "hero": "images/constraint/gyration-radius/hero.png",
+        "icon": "images/constraint/gyration-radius/icon.png"
       }
     },
     "constraint/protein-dna-ipsae": {
       "variants": {
         "social": "images/constraint/protein-dna-ipsae/social.png",
         "carousel": "images/constraint/protein-dna-ipsae/carousel.png",
-        "hero": "images/constraint/protein-dna-ipsae/hero.png"
+        "hero": "images/constraint/protein-dna-ipsae/hero.png",
+        "icon": "images/constraint/protein-dna-ipsae/icon.png"
       }
     },
     "constraint/metal3d-probability": {
       "variants": {
         "social": "images/constraint/metal3d-probability/social.png",
         "carousel": "images/constraint/metal3d-probability/carousel.png",
-        "hero": "images/constraint/metal3d-probability/hero.png"
+        "hero": "images/constraint/metal3d-probability/hero.png",
+        "icon": "images/constraint/metal3d-probability/icon.png"
       }
     },
     "constraint/protein-globularity": {
       "variants": {
         "social": "images/constraint/protein-globularity/social.png",
         "carousel": "images/constraint/protein-globularity/carousel.png",
-        "hero": "images/constraint/protein-globularity/hero.png"
+        "hero": "images/constraint/protein-globularity/hero.png",
+        "icon": "images/constraint/protein-globularity/icon.png"
       }
     },
     "constraint/protein-symmetry-ring": {
       "variants": {
         "social": "images/constraint/protein-symmetry-ring/social.png",
         "carousel": "images/constraint/protein-symmetry-ring/carousel.png",
-        "hero": "images/constraint/protein-symmetry-ring/hero.png"
+        "hero": "images/constraint/protein-symmetry-ring/hero.png",
+        "icon": "images/constraint/protein-symmetry-ring/icon.png"
       }
     },
     "constraint/pyrosetta-interface": {
       "variants": {
         "social": "images/constraint/pyrosetta-interface/social.png",
         "carousel": "images/constraint/pyrosetta-interface/carousel.png",
-        "hero": "images/constraint/pyrosetta-interface/hero.png"
+        "hero": "images/constraint/pyrosetta-interface/hero.png",
+        "icon": "images/constraint/pyrosetta-interface/icon.png"
       }
     },
     "constraint/structure-plddt": {
       "variants": {
         "social": "images/constraint/structure-plddt/social.png",
         "carousel": "images/constraint/structure-plddt/carousel.png",
-        "hero": "images/constraint/structure-plddt/hero.png"
+        "hero": "images/constraint/structure-plddt/hero.png",
+        "icon": "images/constraint/structure-plddt/icon.png"
       }
     },
     "constraint/structure-ptm": {
       "variants": {
         "social": "images/constraint/structure-ptm/social.png",
         "carousel": "images/constraint/structure-ptm/carousel.png",
-        "hero": "images/constraint/structure-ptm/hero.png"
+        "hero": "images/constraint/structure-ptm/hero.png",
+        "icon": "images/constraint/structure-ptm/icon.png"
       }
     },
     "constraint/structure-iptm": {
       "variants": {
         "social": "images/constraint/structure-iptm/social.png",
         "carousel": "images/constraint/structure-iptm/carousel.png",
-        "hero": "images/constraint/structure-iptm/hero.png"
+        "hero": "images/constraint/structure-iptm/hero.png",
+        "icon": "images/constraint/structure-iptm/icon.png"
       }
     },
     "constraint/structure-pae": {
       "variants": {
         "social": "images/constraint/structure-pae/social.png",
         "carousel": "images/constraint/structure-pae/carousel.png",
-        "hero": "images/constraint/structure-pae/hero.png"
+        "hero": "images/constraint/structure-pae/hero.png",
+        "icon": "images/constraint/structure-pae/icon.png"
       }
     },
     "constraint/structure-iplddt": {
       "variants": {
         "social": "images/constraint/structure-iplddt/social.png",
         "carousel": "images/constraint/structure-iplddt/carousel.png",
-        "hero": "images/constraint/structure-iplddt/hero.png"
+        "hero": "images/constraint/structure-iplddt/hero.png",
+        "icon": "images/constraint/structure-iplddt/icon.png"
       }
     },
     "constraint/structure-ipae": {
       "variants": {
         "social": "images/constraint/structure-ipae/social.png",
         "carousel": "images/constraint/structure-ipae/carousel.png",
-        "hero": "images/constraint/structure-ipae/hero.png"
+        "hero": "images/constraint/structure-ipae/hero.png",
+        "icon": "images/constraint/structure-ipae/icon.png"
       }
     },
     "constraint/structure-composite": {
       "variants": {
         "social": "images/constraint/structure-composite/social.png",
         "carousel": "images/constraint/structure-composite/carousel.png",
-        "hero": "images/constraint/structure-composite/hero.png"
+        "hero": "images/constraint/structure-composite/hero.png",
+        "icon": "images/constraint/structure-composite/icon.png"
       }
     },
     "constraint/structure-ensemble-rmsd": {
       "variants": {
         "social": "images/constraint/structure-ensemble-rmsd/social.png",
         "carousel": "images/constraint/structure-ensemble-rmsd/carousel.png",
-        "hero": "images/constraint/structure-ensemble-rmsd/hero.png"
+        "hero": "images/constraint/structure-ensemble-rmsd/hero.png",
+        "icon": "images/constraint/structure-ensemble-rmsd/icon.png"
       }
     },
     "constraint/structure-contact": {
       "variants": {
         "social": "images/constraint/structure-contact/social.png",
         "carousel": "images/constraint/structure-contact/carousel.png",
-        "hero": "images/constraint/structure-contact/hero.png"
+        "hero": "images/constraint/structure-contact/hero.png",
+        "icon": "images/constraint/structure-contact/icon.png"
       }
     },
     "constraint/structure-interface-contact": {
       "variants": {
         "social": "images/constraint/structure-interface-contact/social.png",
         "carousel": "images/constraint/structure-interface-contact/carousel.png",
-        "hero": "images/constraint/structure-interface-contact/hero.png"
+        "hero": "images/constraint/structure-interface-contact/hero.png",
+        "icon": "images/constraint/structure-interface-contact/icon.png"
       }
     },
     "constraint/structure-radius-gyration": {
       "variants": {
         "social": "images/constraint/structure-radius-gyration/social.png",
         "carousel": "images/constraint/structure-radius-gyration/carousel.png",
-        "hero": "images/constraint/structure-radius-gyration/hero.png"
+        "hero": "images/constraint/structure-radius-gyration/hero.png",
+        "icon": "images/constraint/structure-radius-gyration/icon.png"
       }
     },
     "constraint/structure-helix": {
       "variants": {
         "social": "images/constraint/structure-helix/social.png",
         "carousel": "images/constraint/structure-helix/carousel.png",
-        "hero": "images/constraint/structure-helix/hero.png"
+        "hero": "images/constraint/structure-helix/hero.png",
+        "icon": "images/constraint/structure-helix/icon.png"
       }
     },
     "constraint/structure-beta-strand": {
       "variants": {
         "social": "images/constraint/structure-beta-strand/social.png",
         "carousel": "images/constraint/structure-beta-strand/carousel.png",
-        "hero": "images/constraint/structure-beta-strand/hero.png"
+        "hero": "images/constraint/structure-beta-strand/hero.png",
+        "icon": "images/constraint/structure-beta-strand/icon.png"
       }
     },
     "constraint/structure-distogram-cce": {
       "variants": {
         "social": "images/constraint/structure-distogram-cce/social.png",
         "carousel": "images/constraint/structure-distogram-cce/carousel.png",
-        "hero": "images/constraint/structure-distogram-cce/hero.png"
+        "hero": "images/constraint/structure-distogram-cce/hero.png",
+        "icon": "images/constraint/structure-distogram-cce/icon.png"
       }
     },
     "constraint/structure-termini-distance": {
       "variants": {
         "social": "images/constraint/structure-termini-distance/social.png",
         "carousel": "images/constraint/structure-termini-distance/carousel.png",
-        "hero": "images/constraint/structure-termini-distance/hero.png"
+        "hero": "images/constraint/structure-termini-distance/hero.png",
+        "icon": "images/constraint/structure-termini-distance/icon.png"
       }
     },
     "constraint/structure-rmsd": {
       "variants": {
         "social": "images/constraint/structure-rmsd/social.png",
         "carousel": "images/constraint/structure-rmsd/carousel.png",
-        "hero": "images/constraint/structure-rmsd/hero.png"
+        "hero": "images/constraint/structure-rmsd/hero.png",
+        "icon": "images/constraint/structure-rmsd/icon.png"
       }
     },
     "constraint/structure-tmscore": {
       "variants": {
         "social": "images/constraint/structure-tmscore/social.png",
         "carousel": "images/constraint/structure-tmscore/carousel.png",
-        "hero": "images/constraint/structure-tmscore/hero.png"
+        "hero": "images/constraint/structure-tmscore/hero.png",
+        "icon": "images/constraint/structure-tmscore/icon.png"
       }
     },
     "constraint/rna-property-similarity": {
       "variants": {
         "social": "images/constraint/rna-property-similarity/social.png",
         "carousel": "images/constraint/rna-property-similarity/carousel.png",
-        "hero": "images/constraint/rna-property-similarity/hero.png"
+        "hero": "images/constraint/rna-property-similarity/hero.png",
+        "icon": "images/constraint/rna-property-similarity/icon.png"
       }
     },
     "constraint/rna-motif-similarity": {
       "variants": {
         "social": "images/constraint/rna-motif-similarity/social.png",
         "carousel": "images/constraint/rna-motif-similarity/carousel.png",
-        "hero": "images/constraint/rna-motif-similarity/hero.png"
+        "hero": "images/constraint/rna-motif-similarity/hero.png",
+        "icon": "images/constraint/rna-motif-similarity/icon.png"
       }
     },
     "constraint/rna-feature-similarity": {
       "variants": {
         "social": "images/constraint/rna-feature-similarity/social.png",
         "carousel": "images/constraint/rna-feature-similarity/carousel.png",
-        "hero": "images/constraint/rna-feature-similarity/hero.png"
+        "hero": "images/constraint/rna-feature-similarity/hero.png",
+        "icon": "images/constraint/rna-feature-similarity/icon.png"
       }
     },
     "constraint/rna-basepair-similarity": {
       "variants": {
         "social": "images/constraint/rna-basepair-similarity/social.png",
         "carousel": "images/constraint/rna-basepair-similarity/carousel.png",
-        "hero": "images/constraint/rna-basepair-similarity/hero.png"
+        "hero": "images/constraint/rna-basepair-similarity/hero.png",
+        "icon": "images/constraint/rna-basepair-similarity/icon.png"
       }
     },
     "constraint/alphagenome-splice-junction": {
       "variants": {
         "social": "images/constraint/alphagenome-splice-junction/social.png",
         "carousel": "images/constraint/alphagenome-splice-junction/carousel.png",
-        "hero": "images/constraint/alphagenome-splice-junction/hero.png"
+        "hero": "images/constraint/alphagenome-splice-junction/hero.png",
+        "icon": "images/constraint/alphagenome-splice-junction/icon.png"
       }
     },
     "constraint/alphagenome-splice-site-usage": {
       "variants": {
         "social": "images/constraint/alphagenome-splice-site-usage/social.png",
         "carousel": "images/constraint/alphagenome-splice-site-usage/carousel.png",
-        "hero": "images/constraint/alphagenome-splice-site-usage/hero.png"
+        "hero": "images/constraint/alphagenome-splice-site-usage/hero.png",
+        "icon": "images/constraint/alphagenome-splice-site-usage/icon.png"
       }
     },
     "constraint/splice-transformer-intron-boundary": {
       "variants": {
         "social": "images/constraint/splice-transformer-intron-boundary/social.png",
         "carousel": "images/constraint/splice-transformer-intron-boundary/carousel.png",
-        "hero": "images/constraint/splice-transformer-intron-boundary/hero.png"
+        "hero": "images/constraint/splice-transformer-intron-boundary/hero.png",
+        "icon": "images/constraint/splice-transformer-intron-boundary/icon.png"
       }
     },
     "constraint/splice-transformer-specificity": {
       "variants": {
         "social": "images/constraint/splice-transformer-specificity/social.png",
         "carousel": "images/constraint/splice-transformer-specificity/carousel.png",
-        "hero": "images/constraint/splice-transformer-specificity/hero.png"
+        "hero": "images/constraint/splice-transformer-specificity/hero.png",
+        "icon": "images/constraint/splice-transformer-specificity/icon.png"
       }
     },
     "constraint/gap-gini": {
       "variants": {
         "social": "images/constraint/gap-gini/social.png",
         "carousel": "images/constraint/gap-gini/carousel.png",
-        "hero": "images/constraint/gap-gini/hero.png"
+        "hero": "images/constraint/gap-gini/hero.png",
+        "icon": "images/constraint/gap-gini/icon.png"
       }
     },
     "constraint/alphagenome-interval-track": {
       "variants": {
         "social": "images/constraint/alphagenome-interval-track/social.png",
         "carousel": "images/constraint/alphagenome-interval-track/carousel.png",
-        "hero": "images/constraint/alphagenome-interval-track/hero.png"
+        "hero": "images/constraint/alphagenome-interval-track/hero.png",
+        "icon": "images/constraint/alphagenome-interval-track/icon.png"
       }
     },
     "constraint/borzoi-chromatin-accessibility-morse": {
       "variants": {
         "social": "images/constraint/borzoi-chromatin-accessibility-morse/social.png",
         "carousel": "images/constraint/borzoi-chromatin-accessibility-morse/carousel.png",
-        "hero": "images/constraint/borzoi-chromatin-accessibility-morse/hero.png"
+        "hero": "images/constraint/borzoi-chromatin-accessibility-morse/hero.png",
+        "icon": "images/constraint/borzoi-chromatin-accessibility-morse/icon.png"
       }
     },
     "constraint/borzoi-track-activity": {
       "variants": {
         "social": "images/constraint/borzoi-track-activity/social.png",
         "carousel": "images/constraint/borzoi-track-activity/carousel.png",
-        "hero": "images/constraint/borzoi-track-activity/hero.png"
+        "hero": "images/constraint/borzoi-track-activity/hero.png",
+        "icon": "images/constraint/borzoi-track-activity/icon.png"
       }
     },
     "constraint/crispr-array": {
       "variants": {
         "social": "images/constraint/crispr-array/social.png",
         "carousel": "images/constraint/crispr-array/carousel.png",
-        "hero": "images/constraint/crispr-array/hero.png"
+        "hero": "images/constraint/crispr-array/hero.png",
+        "icon": "images/constraint/crispr-array/icon.png"
       }
     },
     "constraint/enformer-chromatin-accessibility-morse": {
       "variants": {
         "social": "images/constraint/enformer-chromatin-accessibility-morse/social.png",
         "carousel": "images/constraint/enformer-chromatin-accessibility-morse/carousel.png",
-        "hero": "images/constraint/enformer-chromatin-accessibility-morse/hero.png"
+        "hero": "images/constraint/enformer-chromatin-accessibility-morse/hero.png",
+        "icon": "images/constraint/enformer-chromatin-accessibility-morse/icon.png"
       }
     },
     "constraint/malinois-activity": {
       "variants": {
         "social": "images/constraint/malinois-activity/social.png",
         "carousel": "images/constraint/malinois-activity/carousel.png",
-        "hero": "images/constraint/malinois-activity/hero.png"
+        "hero": "images/constraint/malinois-activity/hero.png",
+        "icon": "images/constraint/malinois-activity/icon.png"
       }
     },
     "constraint/mirna-specificity": {
       "variants": {
         "social": "images/constraint/mirna-specificity/social.png",
         "carousel": "images/constraint/mirna-specificity/carousel.png",
-        "hero": "images/constraint/mirna-specificity/hero.png"
+        "hero": "images/constraint/mirna-specificity/hero.png",
+        "icon": "images/constraint/mirna-specificity/icon.png"
       }
     },
     "constraint/mmseqs-gene-similarity": {
       "variants": {
         "social": "images/constraint/mmseqs-gene-similarity/social.png",
         "carousel": "images/constraint/mmseqs-gene-similarity/carousel.png",
-        "hero": "images/constraint/mmseqs-gene-similarity/hero.png"
+        "hero": "images/constraint/mmseqs-gene-similarity/hero.png",
+        "icon": "images/constraint/mmseqs-gene-similarity/icon.png"
       }
     },
     "constraint/operator-site": {
       "variants": {
         "social": "images/constraint/operator-site/social.png",
         "carousel": "images/constraint/operator-site/carousel.png",
-        "hero": "images/constraint/operator-site/hero.png"
+        "hero": "images/constraint/operator-site/hero.png",
+        "icon": "images/constraint/operator-site/icon.png"
       }
     },
     "constraint/longest-orf-length": {
       "variants": {
         "social": "images/constraint/longest-orf-length/social.png",
         "carousel": "images/constraint/longest-orf-length/carousel.png",
-        "hero": "images/constraint/longest-orf-length/hero.png"
+        "hero": "images/constraint/longest-orf-length/hero.png",
+        "icon": "images/constraint/longest-orf-length/icon.png"
       }
     },
     "constraint/promoter-strength": {
       "variants": {
         "social": "images/constraint/promoter-strength/social.png",
         "carousel": "images/constraint/promoter-strength/carousel.png",
-        "hero": "images/constraint/promoter-strength/hero.png"
+        "hero": "images/constraint/promoter-strength/hero.png",
+        "icon": "images/constraint/promoter-strength/icon.png"
       }
     },
     "constraint/puffin-promoter-activity": {
       "variants": {
         "social": "images/constraint/puffin-promoter-activity/social.png",
         "carousel": "images/constraint/puffin-promoter-activity/carousel.png",
-        "hero": "images/constraint/puffin-promoter-activity/hero.png"
+        "hero": "images/constraint/puffin-promoter-activity/hero.png",
+        "icon": "images/constraint/puffin-promoter-activity/icon.png"
       }
     },
     "constraint/seq-motif": {
       "variants": {
         "social": "images/constraint/seq-motif/social.png",
         "carousel": "images/constraint/seq-motif/carousel.png",
-        "hero": "images/constraint/seq-motif/hero.png"
+        "hero": "images/constraint/seq-motif/hero.png",
+        "icon": "images/constraint/seq-motif/icon.png"
       }
     },
     "constraint/sigma70-promoter": {
       "variants": {
         "social": "images/constraint/sigma70-promoter/social.png",
         "carousel": "images/constraint/sigma70-promoter/carousel.png",
-        "hero": "images/constraint/sigma70-promoter/hero.png"
+        "hero": "images/constraint/sigma70-promoter/hero.png",
+        "icon": "images/constraint/sigma70-promoter/icon.png"
       }
     },
     "constraint/targetscan-site": {
       "variants": {
         "social": "images/constraint/targetscan-site/social.png",
         "carousel": "images/constraint/targetscan-site/carousel.png",
-        "hero": "images/constraint/targetscan-site/hero.png"
+        "hero": "images/constraint/targetscan-site/hero.png",
+        "icon": "images/constraint/targetscan-site/icon.png"
       }
     },
     "constraint/crispr-tracr-rna": {
       "variants": {
         "social": "images/constraint/crispr-tracr-rna/social.png",
         "carousel": "images/constraint/crispr-tracr-rna/carousel.png",
-        "hero": "images/constraint/crispr-tracr-rna/hero.png"
+        "hero": "images/constraint/crispr-tracr-rna/hero.png",
+        "icon": "images/constraint/crispr-tracr-rna/icon.png"
       }
     },
     "constraint/dinucleotide-composition": {
       "variants": {
         "social": "images/constraint/dinucleotide-composition/social.png",
         "carousel": "images/constraint/dinucleotide-composition/carousel.png",
-        "hero": "images/constraint/dinucleotide-composition/hero.png"
+        "hero": "images/constraint/dinucleotide-composition/hero.png",
+        "icon": "images/constraint/dinucleotide-composition/icon.png"
       }
     },
     "constraint/gc-content": {
       "variants": {
         "social": "images/constraint/gc-content/social.png",
         "carousel": "images/constraint/gc-content/carousel.png",
-        "hero": "images/constraint/gc-content/hero.png"
+        "hero": "images/constraint/gc-content/hero.png",
+        "icon": "images/constraint/gc-content/icon.png"
       }
     },
     "constraint/kmer-frequency": {
       "variants": {
         "social": "images/constraint/kmer-frequency/social.png",
         "carousel": "images/constraint/kmer-frequency/carousel.png",
-        "hero": "images/constraint/kmer-frequency/hero.png"
+        "hero": "images/constraint/kmer-frequency/hero.png",
+        "icon": "images/constraint/kmer-frequency/icon.png"
       }
     },
     "constraint/max-homopolymer": {
       "variants": {
         "social": "images/constraint/max-homopolymer/social.png",
         "carousel": "images/constraint/max-homopolymer/carousel.png",
-        "hero": "images/constraint/max-homopolymer/hero.png"
+        "hero": "images/constraint/max-homopolymer/hero.png",
+        "icon": "images/constraint/max-homopolymer/icon.png"
       }
     },
     "constraint/sequence-length": {
       "variants": {
         "social": "images/constraint/sequence-length/social.png",
         "carousel": "images/constraint/sequence-length/carousel.png",
-        "hero": "images/constraint/sequence-length/hero.png"
+        "hero": "images/constraint/sequence-length/hero.png",
+        "icon": "images/constraint/sequence-length/icon.png"
       }
     },
     "constraint/specific-kmer-frequency": {
       "variants": {
         "social": "images/constraint/specific-kmer-frequency/social.png",
         "carousel": "images/constraint/specific-kmer-frequency/carousel.png",
-        "hero": "images/constraint/specific-kmer-frequency/hero.png"
+        "hero": "images/constraint/specific-kmer-frequency/hero.png",
+        "icon": "images/constraint/specific-kmer-frequency/icon.png"
       }
     },
     "constraint/ablang-perplexity": {
       "variants": {
         "social": "images/constraint/ablang-perplexity/social.png",
         "carousel": "images/constraint/ablang-perplexity/carousel.png",
-        "hero": "images/constraint/ablang-perplexity/hero.png"
+        "hero": "images/constraint/ablang-perplexity/hero.png",
+        "icon": "images/constraint/ablang-perplexity/icon.png"
       }
     },
     "constraint/esm2-perplexity": {
       "variants": {
         "social": "images/constraint/esm2-perplexity/social.png",
         "carousel": "images/constraint/esm2-perplexity/carousel.png",
-        "hero": "images/constraint/esm2-perplexity/hero.png"
+        "hero": "images/constraint/esm2-perplexity/hero.png",
+        "icon": "images/constraint/esm2-perplexity/icon.png"
       }
     },
     "constraint/mpnn-perplexity": {
       "variants": {
         "social": "images/constraint/mpnn-perplexity/social.png",
         "carousel": "images/constraint/mpnn-perplexity/carousel.png",
-        "hero": "images/constraint/mpnn-perplexity/hero.png"
+        "hero": "images/constraint/mpnn-perplexity/hero.png",
+        "icon": "images/constraint/mpnn-perplexity/icon.png"
       }
     },
     "constraint/mpnn-sequence-probability": {
       "variants": {
         "social": "images/constraint/mpnn-sequence-probability/social.png",
         "carousel": "images/constraint/mpnn-sequence-probability/carousel.png",
-        "hero": "images/constraint/mpnn-sequence-probability/hero.png"
+        "hero": "images/constraint/mpnn-sequence-probability/hero.png",
+        "icon": "images/constraint/mpnn-sequence-probability/icon.png"
       }
     },
     "constraint/parade-utr-activity": {
       "variants": {
         "social": "images/constraint/parade-utr-activity/social.png",
         "carousel": "images/constraint/parade-utr-activity/carousel.png",
-        "hero": "images/constraint/parade-utr-activity/hero.png"
+        "hero": "images/constraint/parade-utr-activity/hero.png",
+        "icon": "images/constraint/parade-utr-activity/icon.png"
       }
     },
     "constraint/parade-utr-specificity": {
       "variants": {
         "social": "images/constraint/parade-utr-specificity/social.png",
         "carousel": "images/constraint/parade-utr-specificity/carousel.png",
-        "hero": "images/constraint/parade-utr-specificity/hero.png"
+        "hero": "images/constraint/parade-utr-specificity/hero.png",
+        "icon": "images/constraint/parade-utr-specificity/icon.png"
       }
     },
     "constraint/parade-utr-stability": {
       "variants": {
         "social": "images/constraint/parade-utr-stability/social.png",
         "carousel": "images/constraint/parade-utr-stability/carousel.png",
-        "hero": "images/constraint/parade-utr-stability/hero.png"
+        "hero": "images/constraint/parade-utr-stability/hero.png",
+        "icon": "images/constraint/parade-utr-stability/icon.png"
       }
     },
     "constraint/mfe": {
       "variants": {
         "social": "images/constraint/mfe/social.png",
         "carousel": "images/constraint/mfe/carousel.png",
-        "hero": "images/constraint/mfe/hero.png"
+        "hero": "images/constraint/mfe/hero.png",
+        "icon": "images/constraint/mfe/icon.png"
       }
     },
     "constraint/codon-adaptation-index": {
       "variants": {
         "social": "images/constraint/codon-adaptation-index/social.png",
         "carousel": "images/constraint/codon-adaptation-index/carousel.png",
-        "hero": "images/constraint/codon-adaptation-index/hero.png"
+        "hero": "images/constraint/codon-adaptation-index/hero.png",
+        "icon": "images/constraint/codon-adaptation-index/icon.png"
       }
     },
     "constraint/uracil-content": {
       "variants": {
         "social": "images/constraint/uracil-content/social.png",
         "carousel": "images/constraint/uracil-content/carousel.png",
-        "hero": "images/constraint/uracil-content/hero.png"
+        "hero": "images/constraint/uracil-content/hero.png",
+        "icon": "images/constraint/uracil-content/icon.png"
       }
     },
     "constraint/codonfm-fitness": {
       "variants": {
         "social": "images/constraint/codonfm-fitness/social.png",
         "carousel": "images/constraint/codonfm-fitness/carousel.png",
-        "hero": "images/constraint/codonfm-fitness/hero.png"
+        "hero": "images/constraint/codonfm-fitness/hero.png",
+        "icon": "images/constraint/codonfm-fitness/icon.png"
       }
     },
     "generator/esm2": {
       "variants": {
         "social": "images/generator/esm2/social.png",
         "carousel": "images/generator/esm2/carousel.png",
-        "hero": "images/generator/esm2/hero.png"
+        "hero": "images/generator/esm2/hero.png",
+        "icon": "images/generator/esm2/icon.png"
       }
     },
     "generator/esm3": {
       "variants": {
         "social": "images/generator/esm3/social.png",
         "carousel": "images/generator/esm3/carousel.png",
-        "hero": "images/generator/esm3/hero.png"
+        "hero": "images/generator/esm3/hero.png",
+        "icon": "images/generator/esm3/icon.png"
       }
     },
     "generator/evo1": {
       "variants": {
         "social": "images/generator/evo1/social.png",
         "carousel": "images/generator/evo1/carousel.png",
-        "hero": "images/generator/evo1/hero.png"
+        "hero": "images/generator/evo1/hero.png",
+        "icon": "images/generator/evo1/icon.png"
       }
     },
     "generator/evo2": {
       "variants": {
         "social": "images/generator/evo2/social.png",
         "carousel": "images/generator/evo2/carousel.png",
-        "hero": "images/generator/evo2/hero.png"
+        "hero": "images/generator/evo2/hero.png",
+        "icon": "images/generator/evo2/icon.png"
       }
     },
     "generator/fampnn": {
       "variants": {
         "social": "images/generator/fampnn/social.png",
         "carousel": "images/generator/fampnn/carousel.png",
-        "hero": "images/generator/fampnn/hero.png"
+        "hero": "images/generator/fampnn/hero.png",
+        "icon": "images/generator/fampnn/icon.png"
       }
     },
     "generator/freebindcraft": {
       "variants": {
         "social": "images/generator/freebindcraft/social.png",
         "carousel": "images/generator/freebindcraft/carousel.png",
-        "hero": "images/generator/freebindcraft/hero.png"
+        "hero": "images/generator/freebindcraft/hero.png",
+        "icon": "images/generator/freebindcraft/icon.png"
       }
     },
     "generator/ligandmpnn": {
       "variants": {
         "social": "images/generator/ligandmpnn/social.png",
         "carousel": "images/generator/ligandmpnn/carousel.png",
-        "hero": "images/generator/ligandmpnn/hero.png"
+        "hero": "images/generator/ligandmpnn/hero.png",
+        "icon": "images/generator/ligandmpnn/icon.png"
       }
     },
     "generator/mpnn-mutation": {
       "variants": {
         "social": "images/generator/mpnn-mutation/social.png",
         "carousel": "images/generator/mpnn-mutation/carousel.png",
-        "hero": "images/generator/mpnn-mutation/hero.png"
+        "hero": "images/generator/mpnn-mutation/hero.png",
+        "icon": "images/generator/mpnn-mutation/icon.png"
       }
     },
     "generator/msa": {
       "variants": {
         "social": "images/generator/msa/social.png",
         "carousel": "images/generator/msa/carousel.png",
-        "hero": "images/generator/msa/hero.png"
+        "hero": "images/generator/msa/hero.png",
+        "icon": "images/generator/msa/icon.png"
       }
     },
     "generator/position-weight": {
       "variants": {
         "social": "images/generator/position-weight/social.png",
         "carousel": "images/generator/position-weight/carousel.png",
-        "hero": "images/generator/position-weight/hero.png"
+        "hero": "images/generator/position-weight/hero.png",
+        "icon": "images/generator/position-weight/icon.png"
       }
     },
     "generator/progen2": {
       "variants": {
         "social": "images/generator/progen2/social.png",
         "carousel": "images/generator/progen2/carousel.png",
-        "hero": "images/generator/progen2/hero.png"
+        "hero": "images/generator/progen2/hero.png",
+        "icon": "images/generator/progen2/icon.png"
       }
     },
     "generator/proteinmpnn": {
       "variants": {
         "social": "images/generator/proteinmpnn/social.png",
         "carousel": "images/generator/proteinmpnn/carousel.png",
-        "hero": "images/generator/proteinmpnn/hero.png"
+        "hero": "images/generator/proteinmpnn/hero.png",
+        "icon": "images/generator/proteinmpnn/icon.png"
       }
     },
     "generator/random-nucleotide": {
       "variants": {
         "social": "images/generator/random-nucleotide/social.png",
         "carousel": "images/generator/random-nucleotide/carousel.png",
-        "hero": "images/generator/random-nucleotide/hero.png"
+        "hero": "images/generator/random-nucleotide/hero.png",
+        "icon": "images/generator/random-nucleotide/icon.png"
       }
     },
     "generator/random-protein": {
       "variants": {
         "social": "images/generator/random-protein/social.png",
         "carousel": "images/generator/random-protein/carousel.png",
-        "hero": "images/generator/random-protein/hero.png"
+        "hero": "images/generator/random-protein/hero.png",
+        "icon": "images/generator/random-protein/icon.png"
       }
     },
     "generator/rfdiffusion-mpnn-binder": {
       "variants": {
         "social": "images/generator/rfdiffusion-mpnn-binder/social.png",
         "carousel": "images/generator/rfdiffusion-mpnn-binder/carousel.png",
-        "hero": "images/generator/rfdiffusion-mpnn-binder/hero.png"
+        "hero": "images/generator/rfdiffusion-mpnn-binder/hero.png",
+        "icon": "images/generator/rfdiffusion-mpnn-binder/icon.png"
       }
     },
     "generator/semigreedy-mutation": {
       "variants": {
         "social": "images/generator/semigreedy-mutation/social.png",
         "carousel": "images/generator/semigreedy-mutation/carousel.png",
-        "hero": "images/generator/semigreedy-mutation/hero.png"
+        "hero": "images/generator/semigreedy-mutation/hero.png",
+        "icon": "images/generator/semigreedy-mutation/icon.png"
       }
     },
     "generator/codonfm": {
       "variants": {
         "social": "images/generator/codonfm/social.png",
         "carousel": "images/generator/codonfm/carousel.png",
-        "hero": "images/generator/codonfm/hero.png"
+        "hero": "images/generator/codonfm/hero.png",
+        "icon": "images/generator/codonfm/icon.png"
       }
     },
     "optimizer/beam-search": {
       "variants": {
         "social": "images/optimizer/beam-search/social.png",
         "carousel": "images/optimizer/beam-search/carousel.png",
-        "hero": "images/optimizer/beam-search/hero.png"
+        "hero": "images/optimizer/beam-search/hero.png",
+        "icon": "images/optimizer/beam-search/icon.png"
       }
     },
     "optimizer/cycling": {
       "variants": {
         "social": "images/optimizer/cycling/social.png",
         "carousel": "images/optimizer/cycling/carousel.png",
-        "hero": "images/optimizer/cycling/hero.png"
+        "hero": "images/optimizer/cycling/hero.png",
+        "icon": "images/optimizer/cycling/icon.png"
       }
     },
     "optimizer/genetic-algorithm": {
       "variants": {
         "social": "images/optimizer/genetic-algorithm/social.png",
         "carousel": "images/optimizer/genetic-algorithm/carousel.png",
-        "hero": "images/optimizer/genetic-algorithm/hero.png"
+        "hero": "images/optimizer/genetic-algorithm/hero.png",
+        "icon": "images/optimizer/genetic-algorithm/icon.png"
       }
     },
     "optimizer/gradient": {
       "variants": {
         "social": "images/optimizer/gradient/social.png",
         "carousel": "images/optimizer/gradient/carousel.png",
-        "hero": "images/optimizer/gradient/hero.png"
+        "hero": "images/optimizer/gradient/hero.png",
+        "icon": "images/optimizer/gradient/icon.png"
       }
     },
     "optimizer/mcmc": {
       "variants": {
         "social": "images/optimizer/mcmc/social.png",
         "carousel": "images/optimizer/mcmc/carousel.png",
-        "hero": "images/optimizer/mcmc/hero.png"
+        "hero": "images/optimizer/mcmc/hero.png",
+        "icon": "images/optimizer/mcmc/icon.png"
       }
     },
     "optimizer/rejection-sampling": {
       "variants": {
         "social": "images/optimizer/rejection-sampling/social.png",
         "carousel": "images/optimizer/rejection-sampling/carousel.png",
-        "hero": "images/optimizer/rejection-sampling/hero.png"
+        "hero": "images/optimizer/rejection-sampling/hero.png",
+        "icon": "images/optimizer/rejection-sampling/icon.png"
       }
     },
     "tool/vina": {
@@ -1683,7 +1894,8 @@
         "carousel": "images/tool/vina/carousel.png",
         "hero": "images/tool/vina/hero.png",
         "app": "images/tool/vina/app.png",
-        "hero_plain": "images/tool/vina/hero_plain.png"
+        "hero_plain": "images/tool/vina/hero_plain.png",
+        "icon": "images/tool/vina/icon.png"
       }
     },
     "tool/esmc_sae": {
@@ -1692,7 +1904,8 @@
         "carousel": "images/tool/esmc_sae/carousel.png",
         "hero": "images/tool/esmc_sae/hero.png",
         "app": "images/tool/esmc_sae/app.png",
-        "hero_plain": "images/tool/esmc_sae/hero_plain.png"
+        "hero_plain": "images/tool/esmc_sae/hero_plain.png",
+        "icon": "images/tool/esmc_sae/icon.png"
       }
     },
     "tool/codonfm": {
@@ -1701,7 +1914,8 @@
         "carousel": "images/tool/codonfm/carousel.png",
         "hero": "images/tool/codonfm/hero.png",
         "app": "images/tool/codonfm/app.png",
-        "hero_plain": "images/tool/codonfm/hero_plain.png"
+        "hero_plain": "images/tool/codonfm/hero_plain.png",
+        "icon": "images/tool/codonfm/icon.png"
       }
     },
     "tool/cherimoya": {
@@ -1710,7 +1924,8 @@
         "carousel": "images/tool/cherimoya/carousel.png",
         "hero": "images/tool/cherimoya/hero.png",
         "app": "images/tool/cherimoya/app.png",
-        "hero_plain": "images/tool/cherimoya/hero_plain.png"
+        "hero_plain": "images/tool/cherimoya/hero_plain.png",
+        "icon": "images/tool/cherimoya/icon.png"
       }
     },
     "tool/primer3": {
@@ -1719,7 +1934,8 @@
         "carousel": "images/tool/primer3/carousel.png",
         "hero": "images/tool/primer3/hero.png",
         "app": "images/tool/primer3/app.png",
-        "hero_plain": "images/tool/primer3/hero_plain.png"
+        "hero_plain": "images/tool/primer3/hero_plain.png",
+        "icon": "images/tool/primer3/icon.png"
       }
     }
   }
